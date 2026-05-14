@@ -1,0 +1,30 @@
+# Local captures and sensitive lab artifacts
+*.pcap
+*.pcapng
+*.evtx
+*.raw
+*.mem
+*.img
+*.ova
+*.ovf
+*.vmdk
+*.log
+
+# Secrets and environment files
+.env
+secrets.*
+credentials.*
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
